@@ -1,0 +1,1 @@
+[![Alternate Text]({image-url})]({https://asciinema.org/a/EGUcLB1y4RBBdf1rxKsErmOoM?speed=2.5&theme=solarized-dark&cols=78&rows=18} "Link Title")
